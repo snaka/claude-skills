@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "snaka-skills",
+  "description": "snaka's personal Claude Code skills",
+  "owner": {
+    "name": "snaka"
+  },
+  "plugins": [
+    {
+      "name": "open-in-pane",
+      "description": "Show files to the user in a reusable tmux side pane instead of dumping their contents into the conversation",
+      "version": "0.1.0",
+      "source": "./plugins/open-in-pane",
+      "category": "productivity"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "open-in-pane",
+  "description": "Show files to the user in a reusable tmux side pane instead of dumping their contents into the conversation",
+  "version": "0.1.0",
+  "author": {
+    "name": "snaka"
+  },
+  "homepage": "https://github.com/snaka/claude-skills",
+  "repository": "https://github.com/snaka/claude-skills",
+  "license": "MIT"
+}
