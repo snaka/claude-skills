@@ -17,6 +17,7 @@ To update later:
 ```
 /plugin marketplace update snaka-skills
 /plugin update open-in-pane@snaka-skills
+/plugin update herdr-pane-title@snaka-skills
 ```
 
 ## Plugins
