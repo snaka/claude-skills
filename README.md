@@ -9,6 +9,7 @@ Add this repository as a plugin marketplace, then install the plugins you want:
 ```
 /plugin marketplace add snaka/claude-skills
 /plugin install open-in-pane@snaka-skills
+/plugin install herdr-pane-title@snaka-skills
 ```
 
 To update later:
@@ -30,6 +31,28 @@ Claude invokes it automatically when you ask to "show" or "open" a file inside a
 /open-in-pane:open-in-pane path/to/file [line]
 ```
 
+### herdr-pane-title
+
+Shows the Claude Code session title on the [herdr](https://herdr.dev) pane border, so you can
+tell at a glance what each agent pane is working on. Requires herdr and `jq`.
+
+Claude Code already writes its session title as the terminal title, and herdr already captures
+it as `terminal_title_stripped`. The pane border, however, draws pane metadata rather than the
+terminal title, so this plugin's hook reads that value back out of herdr and reports it as
+display-only metadata. It runs on `SessionStart`, `UserPromptSubmit` and `Stop`, and is a no-op
+outside herdr.
+
+To also show the title in the agent panel rows, add this to `~/.config/herdr/config.toml`
+(that part is herdr configuration, not something a plugin can install):
+
+```toml
+[ui]
+show_agent_labels_on_pane_borders = true
+
+[ui.sidebar.agents.rows_by_agent]
+claude = [["state_icon", "workspace", "tab"], [{ token = "terminal_title_stripped", dim = false }], ["agent"]]
+```
+
 ## Repository layout
 
 ```
@@ -41,6 +64,11 @@ plugins/
       open-in-pane/
         SKILL.md
         scripts/open-in-pane.sh
+  herdr-pane-title/
+    .claude-plugin/plugin.json
+    hooks/
+      hooks.json                  # hook registration
+      herdr-pane-title.sh
 ```
 
 ## License

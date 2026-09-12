@@ -1,0 +1,11 @@
+{
+  "name": "herdr-pane-title",
+  "description": "Show the Claude Code session title on the herdr pane border, so you can tell at a glance what each agent pane is working on",
+  "version": "0.1.0",
+  "author": {
+    "name": "snaka"
+  },
+  "homepage": "https://github.com/snaka/claude-skills",
+  "repository": "https://github.com/snaka/claude-skills",
+  "license": "MIT"
+}
