@@ -14,10 +14,10 @@
       "category": "productivity"
     },
     {
-      "name": "herdr-pane-title",
-      "description": "Show the Claude Code session title on the herdr pane border, so you can tell at a glance what each agent pane is working on",
-      "version": "0.1.0",
-      "source": "./plugins/herdr-pane-title",
+      "name": "herdr",
+      "description": "herdr companions for Claude Code: shepherd, a coordinator/worker skill that runs each piece of work as a Claude session in its own herdr tab, and a hook that shows the session title on the pane border",
+      "version": "0.2.0",
+      "source": "./plugins/herdr",
       "category": "productivity"
     }
   ]

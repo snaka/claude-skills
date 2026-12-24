@@ -1,0 +1,11 @@
+{
+  "name": "herdr",
+  "description": "herdr companions for Claude Code: shepherd, a coordinator/worker skill that runs each piece of work as a Claude session in its own herdr tab, and a hook that shows the session title on the pane border",
+  "version": "0.2.0",
+  "author": {
+    "name": "snaka"
+  },
+  "homepage": "https://github.com/snaka/claude-skills",
+  "repository": "https://github.com/snaka/claude-skills",
+  "license": "MIT"
+}
